@@ -25,6 +25,13 @@ Automating everything with PYTHON
 
 ---
 
+### Painting of the Day
+
+<p align="center">
+  <img src="art/today.svg" alt="Daily ASCII painting" />
+</p>
+
+---
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=mazinod13&hide_border=true&theme=github-dark-blue" alt="GitHub streak" />
