@@ -27,6 +27,10 @@ Automating everything with PYTHON
 
 ### Painting of the Day
 
+<!-- painting:start -->
+<p align="center"><a href="https://en.wikipedia.org/wiki/The_Swing_%28Fragonard%29"><b>The Swing</b></a> by Jean-Honoré Fragonard</p>
+<!-- painting:end -->
+
 <p align="center">
   <img src="art/today.svg" alt="Daily ASCII painting" />
 </p>
