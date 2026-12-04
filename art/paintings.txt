@@ -5,34 +5,17 @@ Mona Lisa | 0.18,0.07,0.85,0.56
 The Great Wave off Kanagawa
 The Starry Night
 Girl with a Pearl Earring
-The Birth of Venus
-The Night Watch
-The Scream
-Wanderer Above the Sea of Fog
-The Kiss (Klimt)
-Café Terrace at Night
-The Hay Wain
-Impression, Sunrise
-A Sunday Afternoon on the Island of La Grande Jatte
-The Garden of Earthly Delights
+Lady with an Ermine
+Ginevra de' Benci
 Arnolfini Portrait
-Las Meninas
-The Last Supper (Leonardo)
-The Creation of Adam
-The Fighting Temeraire
-Liberty Leading the People
-The Raft of the Medusa
-Bal du moulin de la Galette
-The Swing (Fragonard)
-The Third of May 1808
-The Tower of Babel (Bruegel)
-The Hunters in the Snow
-The Gleaners
-Ophelia (Millais)
-The Lady of Shalott (Waterhouse)
-Whistler's Mother
-The Ambassadors (Holbein)
-The School of Athens
-Primavera (Botticelli)
-Bedroom in Arles
-Almond Blossoms
+Laughing Cavalier
+Portrait of Innocent X
+Portrait of Madame Récamier
+Portrait of Madame X
+Portrait of Dr. Gachet
+Self-Portrait with Bandaged Ear
+Portrait of Adele Bloch-Bauer I
+Portrait of Gertrude Stein
+Woman with a Hat
+Portrait of Wally
+Self-Portrait with Thorn Necklace and Hummingbird
