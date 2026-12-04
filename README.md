@@ -28,7 +28,7 @@ Automating everything with PYTHON
 ### Painting of the Day
 
 <!-- painting:start -->
-<p align="center"><a href="https://en.wikipedia.org/wiki/The_Swing_%28Fragonard%29"><b>The Swing</b></a> by Jean-Honoré Fragonard</p>
+<p align="center"><a href="https://en.wikipedia.org/wiki/The_Third_of_May_1808"><b>The Third of May 1808</b></a> by Francisco Goya</p>
 <!-- painting:end -->
 
 <p align="center">
