@@ -2,7 +2,7 @@ name: Daily ASCII art
 
 on:
   schedule:
-    - cron: "0 0 * * *"     # daily, 00:00 UTC
+    - cron: "17 0 * * *"    # daily, 00:17 UTC (off the busy top of the hour)
   workflow_dispatch:         # manual Run workflow button
 
 permissions:
@@ -26,6 +26,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add art/today.svg README.md
+          git add -A art README.md
           git diff --cached --quiet || git commit -m "chore: new ASCII painting"
           git push

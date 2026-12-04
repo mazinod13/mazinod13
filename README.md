@@ -29,11 +29,10 @@ Automating everything with PYTHON
 
 <!-- painting:start -->
 <p align="center"><a href="https://en.wikipedia.org/wiki/The_Third_of_May_1808"><b>The Third of May 1808</b></a> by Francisco Goya</p>
-<!-- painting:end -->
-
 <p align="center">
-  <img src="art/today.svg" alt="Daily ASCII painting" />
+  <img src="art/today-2026-12-04.svg" alt="ASCII art of The Third of May 1808 by Francisco Goya" />
 </p>
+<!-- painting:end -->
 
 ---
 

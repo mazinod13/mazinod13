@@ -16,7 +16,7 @@ CHAR_W, LINE_H = FONT * 0.6, FONT * 1.2
 CHARS = " .:-=+*#%@"   # dim -> bright, for a dark background
 
 PAINTINGS = Path("art/paintings.txt")
-OUT = Path("art/today.svg")
+ART = Path("art")
 README = Path("README.md")
 API = "https://en.wikipedia.org/w/api.php"
 WIKIDATA = "https://www.wikidata.org/w/api.php"
@@ -96,18 +96,27 @@ def describe(page):
     return name, painter, url
 
 
-def update_readme(name, painter, url):
-    """Replace the text between the painting markers in README.md."""
+def update_readme(name, painter, url, svg: Path):
+    """Replace the caption and image between the painting markers in README.md.
+
+    The image file name changes every day, so browsers and GitHub's image cache can
+    never show yesterday's painting.
+    """
     text = README.read_text(encoding="utf-8")
     start, end = "<!-- painting:start -->", "<!-- painting:end -->"
     if start not in text or end not in text:
-        print("README markers not found; caption not updated.", file=sys.stderr)
-        return
+        sys.exit("README.md is missing the painting markers; nothing updated.")
     by = f" by {escape(painter)}" if painter else ""
-    caption = f'<p align="center"><a href="{escape(url)}"><b>{escape(name)}</b></a>{by}</p>'
+    label = f"{name}{f' by {painter}' if painter else ''}"
+    block = (
+        f'<p align="center"><a href="{escape(url)}"><b>{escape(name)}</b></a>{by}</p>\n'
+        f'<p align="center">\n'
+        f'  <img src="{svg.as_posix()}" alt="ASCII art of {escape(label, {chr(34): "&quot;"})}" />\n'
+        f'</p>'
+    )
     head, rest = text.split(start, 1)
     _, tail = rest.split(end, 1)
-    README.write_text(f"{head}{start}\n{caption}\n{end}{tail}", encoding="utf-8")
+    README.write_text(f"{head}{start}\n{block}\n{end}{tail}", encoding="utf-8", newline="\n")
 
 
 def build_svg(img: Image.Image, out: Path, crop=None, title=""):
@@ -148,12 +157,14 @@ def build_svg(img: Image.Image, out: Path, crop=None, title=""):
   <rect width="100%" height="100%" fill="#0d1117"/>
   {chr(10).join(lines)}
 </svg>'''
-    out.write_text(svg, encoding="utf-8")
+    out.write_text(svg, encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":
     paintings = load_paintings()
-    start = datetime.date.today().timetuple().tm_yday % len(paintings)
+    today = datetime.date.today()
+    out = ART / f"today-{today.isoformat()}.svg"
+    start = today.timetuple().tm_yday % len(paintings)
     for i in range(MAX_TRIES):
         title, crop = paintings[(start + i) % len(paintings)]
         try:
@@ -163,9 +174,12 @@ if __name__ == "__main__":
             continue
         name, painter, url = describe(page)
         label = f"{name} by {painter}" if painter else name
-        build_svg(img, OUT, crop, label)
-        update_readme(name, painter, url)
-        print(f"Generated {OUT}: {label}")
+        build_svg(img, out, crop, label)
+        update_readme(name, painter, url, out)
+        for old in ART.glob("today*.svg"):     # drop previous days' files
+            if old != out:
+                old.unlink()
+        print(f"Generated {out}: {label}")
         break
     else:
-        sys.exit("All attempts failed; art/today.svg left unchanged.")
+        sys.exit("All attempts failed; yesterday's painting left in place.")
