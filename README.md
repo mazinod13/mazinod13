@@ -28,9 +28,9 @@ Automating everything with PYTHON
 ### Painting of the Day
 
 <!-- painting:start -->
-<p align="center"><a href="https://en.wikipedia.org/wiki/Portrait_of_Gertrude_Stein"><b>Portrait of Gertrude Stein</b></a> by Pablo Picasso</p>
+<p align="center"><a href="https://en.wikipedia.org/wiki/Woman_with_a_Hat"><b>Woman with a Hat</b></a> by Henri Matisse</p>
 <p align="center">
-  <img src="art/today-2026-12-04.svg" alt="ASCII art of Portrait of Gertrude Stein by Pablo Picasso" />
+  <img src="art/today-2026-12-05.svg" alt="ASCII art of Woman with a Hat by Henri Matisse" />
 </p>
 <!-- painting:end -->
 
