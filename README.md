@@ -28,9 +28,9 @@ Automating everything with PYTHON
 ### Painting of the Day
 
 <!-- painting:start -->
-<p align="center"><a href="https://en.wikipedia.org/wiki/Mona_Lisa"><b>Mona Lisa</b></a> by Leonardo da Vinci</p>
+<p align="center"><a href="https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa"><b>The Great Wave off Kanagawa</b></a> by Katsushika Hokusai</p>
 <p align="center">
-  <img src="art/today-2026-12-08.svg" alt="ASCII art of Mona Lisa by Leonardo da Vinci" />
+  <img src="art/today-2026-12-09.svg" alt="ASCII art of The Great Wave off Kanagawa by Katsushika Hokusai" />
 </p>
 <!-- painting:end -->
 
