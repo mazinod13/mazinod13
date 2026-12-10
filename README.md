@@ -28,9 +28,9 @@ Automating everything with PYTHON
 ### Painting of the Day
 
 <!-- painting:start -->
-<p align="center"><a href="https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa"><b>The Great Wave off Kanagawa</b></a> by Katsushika Hokusai</p>
+<p align="center"><a href="https://en.wikipedia.org/wiki/The_Starry_Night"><b>The Starry Night</b></a> by Vincent van Gogh</p>
 <p align="center">
-  <img src="art/today-2026-12-09.svg" alt="ASCII art of The Great Wave off Kanagawa by Katsushika Hokusai" />
+  <img src="art/today-2026-12-10.svg" alt="ASCII art of The Starry Night by Vincent van Gogh" />
 </p>
 <!-- painting:end -->
 
