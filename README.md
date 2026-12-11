@@ -28,9 +28,9 @@ Automating everything with PYTHON
 ### Painting of the Day
 
 <!-- painting:start -->
-<p align="center"><a href="https://en.wikipedia.org/wiki/The_Starry_Night"><b>The Starry Night</b></a> by Vincent van Gogh</p>
+<p align="center"><a href="https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring"><b>Girl with a Pearl Earring</b></a> by Johannes Vermeer</p>
 <p align="center">
-  <img src="art/today-2026-12-10.svg" alt="ASCII art of The Starry Night by Vincent van Gogh" />
+  <img src="art/today-2026-12-11.svg" alt="ASCII art of Girl with a Pearl Earring by Johannes Vermeer" />
 </p>
 <!-- painting:end -->
 
