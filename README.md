@@ -28,9 +28,9 @@ Automating everything with PYTHON
 ### Painting of the Day
 
 <!-- painting:start -->
-<p align="center"><a href="https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring"><b>Girl with a Pearl Earring</b></a> by Johannes Vermeer</p>
+<p align="center"><a href="https://en.wikipedia.org/wiki/Lady_with_an_Ermine"><b>Lady with an Ermine</b></a> by Leonardo da Vinci</p>
 <p align="center">
-  <img src="art/today-2026-12-11.svg" alt="ASCII art of Girl with a Pearl Earring by Johannes Vermeer" />
+  <img src="art/today-2026-12-12.svg" alt="ASCII art of Lady with an Ermine by Leonardo da Vinci" />
 </p>
 <!-- painting:end -->
 
