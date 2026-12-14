@@ -28,9 +28,9 @@ Automating everything with PYTHON
 ### Painting of the Day
 
 <!-- painting:start -->
-<p align="center"><a href="https://en.wikipedia.org/wiki/Ginevra_de%27_Benci"><b>Ginevra de' Benci</b></a> by Leonardo da Vinci</p>
+<p align="center"><a href="https://en.wikipedia.org/wiki/Arnolfini_Portrait"><b>Arnolfini Portrait</b></a> by Jan van Eyck</p>
 <p align="center">
-  <img src="art/today-2026-12-13.svg" alt="ASCII art of Ginevra de' Benci by Leonardo da Vinci" />
+  <img src="art/today-2026-12-14.svg" alt="ASCII art of Arnolfini Portrait by Jan van Eyck" />
 </p>
 <!-- painting:end -->
 
