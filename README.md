@@ -28,9 +28,9 @@ Automating everything with PYTHON
 ### Painting of the Day
 
 <!-- painting:start -->
-<p align="center"><a href="https://en.wikipedia.org/wiki/Arnolfini_Portrait"><b>Arnolfini Portrait</b></a> by Jan van Eyck</p>
+<p align="center"><a href="https://en.wikipedia.org/wiki/Laughing_Cavalier"><b>Laughing Cavalier</b></a> by Frans Hals</p>
 <p align="center">
-  <img src="art/today-2026-12-14.svg" alt="ASCII art of Arnolfini Portrait by Jan van Eyck" />
+  <img src="art/today-2026-12-15.svg" alt="ASCII art of Laughing Cavalier by Frans Hals" />
 </p>
 <!-- painting:end -->
 
