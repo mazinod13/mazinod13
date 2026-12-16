@@ -28,9 +28,9 @@ Automating everything with PYTHON
 ### Painting of the Day
 
 <!-- painting:start -->
-<p align="center"><a href="https://en.wikipedia.org/wiki/Laughing_Cavalier"><b>Laughing Cavalier</b></a> by Frans Hals</p>
+<p align="center"><a href="https://en.wikipedia.org/wiki/Portrait_of_Innocent_X"><b>Portrait of Innocent X</b></a> by Diego Velázquez</p>
 <p align="center">
-  <img src="art/today-2026-12-15.svg" alt="ASCII art of Laughing Cavalier by Frans Hals" />
+  <img src="art/today-2026-12-16.svg" alt="ASCII art of Portrait of Innocent X by Diego Velázquez" />
 </p>
 <!-- painting:end -->
 
