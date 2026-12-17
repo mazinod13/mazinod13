@@ -28,9 +28,9 @@ Automating everything with PYTHON
 ### Painting of the Day
 
 <!-- painting:start -->
-<p align="center"><a href="https://en.wikipedia.org/wiki/Portrait_of_Innocent_X"><b>Portrait of Innocent X</b></a> by Diego Velázquez</p>
+<p align="center"><a href="https://en.wikipedia.org/wiki/Portrait_of_Madame_R%C3%A9camier"><b>Portrait of Madame Récamier</b></a> by Jacques-Louis David</p>
 <p align="center">
-  <img src="art/today-2026-12-16.svg" alt="ASCII art of Portrait of Innocent X by Diego Velázquez" />
+  <img src="art/today-2026-12-17.svg" alt="ASCII art of Portrait of Madame Récamier by Jacques-Louis David" />
 </p>
 <!-- painting:end -->
 
