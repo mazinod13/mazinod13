@@ -28,9 +28,9 @@ Automating everything with PYTHON
 ### Painting of the Day
 
 <!-- painting:start -->
-<p align="center"><a href="https://en.wikipedia.org/wiki/Portrait_of_Dr._Gachet"><b>Portrait of Dr. Gachet</b></a> by Vincent van Gogh</p>
+<p align="center"><a href="https://en.wikipedia.org/wiki/Self-Portrait_with_Bandaged_Ear"><b>Self-Portrait with Bandaged Ear</b></a> by Vincent van Gogh</p>
 <p align="center">
-  <img src="art/today-2026-12-19.svg" alt="ASCII art of Portrait of Dr. Gachet by Vincent van Gogh" />
+  <img src="art/today-2026-12-20.svg" alt="ASCII art of Self-Portrait with Bandaged Ear by Vincent van Gogh" />
 </p>
 <!-- painting:end -->
 
