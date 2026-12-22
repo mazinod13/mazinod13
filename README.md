@@ -28,9 +28,9 @@ Automating everything with PYTHON
 ### Painting of the Day
 
 <!-- painting:start -->
-<p align="center"><a href="https://en.wikipedia.org/wiki/Portrait_of_Adele_Bloch-Bauer_I"><b>Portrait of Adele Bloch-Bauer I</b></a> by Gustav Klimt</p>
+<p align="center"><a href="https://en.wikipedia.org/wiki/Portrait_of_Gertrude_Stein"><b>Portrait of Gertrude Stein</b></a> by Pablo Picasso</p>
 <p align="center">
-  <img src="art/today-2026-12-21.svg" alt="ASCII art of Portrait of Adele Bloch-Bauer I by Gustav Klimt" />
+  <img src="art/today-2026-12-22.svg" alt="ASCII art of Portrait of Gertrude Stein by Pablo Picasso" />
 </p>
 <!-- painting:end -->
 
