@@ -28,9 +28,9 @@ Automating everything with PYTHON
 ### Painting of the Day
 
 <!-- painting:start -->
-<p align="center"><a href="https://en.wikipedia.org/wiki/Portrait_of_Wally"><b>Portrait of Wally</b></a> by Egon Schiele</p>
+<p align="center"><a href="https://en.wikipedia.org/wiki/Mona_Lisa"><b>Mona Lisa</b></a> by Leonardo da Vinci</p>
 <p align="center">
-  <img src="art/today-2026-12-24.svg" alt="ASCII art of Portrait of Wally by Egon Schiele" />
+  <img src="art/today-2026-12-25.svg" alt="ASCII art of Mona Lisa by Leonardo da Vinci" />
 </p>
 <!-- painting:end -->
 
