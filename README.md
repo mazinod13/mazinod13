@@ -28,9 +28,9 @@ Automating everything with PYTHON
 ### Painting of the Day
 
 <!-- painting:start -->
-<p align="center"><a href="https://en.wikipedia.org/wiki/Ginevra_de%27_Benci"><b>Ginevra de' Benci</b></a> by Leonardo da Vinci</p>
+<p align="center"><a href="https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa"><b>The Great Wave off Kanagawa</b></a> by Katsushika Hokusai</p>
 <p align="center">
-  <img src="art/today-2026-12-31.svg" alt="ASCII art of Ginevra de' Benci by Leonardo da Vinci" />
+  <img src="art/today-2027-01-01.svg" alt="ASCII art of The Great Wave off Kanagawa by Katsushika Hokusai" />
 </p>
 <!-- painting:end -->
 
